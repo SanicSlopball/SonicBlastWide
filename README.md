@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36358332/README.md)
 # Sonic Blast — Widescreen PC Port (Game Gear)
 
 A native Windows/Linux port of **Sonic Blast** (Sega Game Gear, 1996) that plays in true **16:9 widescreen**. In levels you see the full 256×144 picture, edge to edge, instead of the Game Gear's 160×144. The extra width shows the real level, drawn straight from the game's own level data. The port runs on its own Game Gear engine (Z80, video chip and sound chip) with an SDL2 frontend, and adds an in-game menu with cheats and a zone select.
